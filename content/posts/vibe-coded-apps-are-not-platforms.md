@@ -92,8 +92,6 @@ The problem is only ever confusing one thing for the other. A proof of concept i
 
 AI code generation will not put engineers out of work. I, for one, am busier than ever! It has, however, made the first draft much cheaper and left everything after it mostly where it was. When the first draft is close to free, the value moves to everything after it. The city, the platform, and the people who know how to build them.
 
-I am aware that an infrastructure engineer writing "hire an infrastructure engineer" is not exactly a neutral witness, so weigh that as you see fit. But the argument does not rest on a job title. It rests on what happens at 3AM or when the auditors turn up.
-
-This post is the why. In future posts I will get into the how, how I actually work with these tools day to day, and how I go about building the city underneath an application, piece by piece, so that the shop stays open.
+I am aware that a platform architect writing "hire a platform architect" is not exactly a neutral witness, so weigh that as you see fit. But the argument does not rest on a job title. It rests on what happens at 3AM or when the auditors turn up.
 
 If you have built something with these tools and it works, that is genuinely good. Just be honest about what you have. A shop in a field. Before you promise to open a hundred more, find the people who know how to build the city around them. It takes a village to build a city. It always has.

@@ -1,10 +1,10 @@
 ---
 title: "About"
 date: 2026-01-04
-description: "Infrastructure engineer. On-premise, AWS, and everything in between."
+description: "Platform architect. On-premise, AWS, and everything in between."
 ---
 
-I'm an infrastructure engineer with nearly 20 years of experience keeping systems running. Data centres, virtual machines, networks, and cloud platforms. Whatever the workload runs on, the job is the same, make it reliable, make it secure, and make it something the next person can understand.
+I'm a platform architect with nearly 20 years of experience keeping systems running. Data centres, virtual machines, networks, and cloud platforms. Whatever the workload runs on, the job is the same, make it reliable, make it secure, and make it something the next person can understand.
 
 Most of my work these days lands on AWS, but I started long before the cloud was the default answer. Racking hardware, wiring networks, and running things on metal teaches you where the abstractions leak. That perspective still shapes how I design cloud systems now.
 
